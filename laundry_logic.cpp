@@ -7,7 +7,7 @@
 #include <sstream>
 
 namespace {
-std::string sanitasiKoma(std::string teks) {
+std::string hapusKoma(std::string teks) {
     std::replace(teks.begin(), teks.end(), ',', ' ');
     return teks;
 }
@@ -51,8 +51,8 @@ bool tambahPelanggan(std::vector<Pelanggan>& daftarPlg,
 
     Pelanggan baru;
     baru.id_pelanggan = formatKodeOtomatis("PLG", static_cast<int>(daftarPlg.size()) + 1);
-    baru.nama = sanitasiKoma(nama);
-    baru.no_hp = sanitasiKoma(noHp);
+    baru.nama = hapusKoma(nama);
+    baru.no_hp = hapusKoma(noHp);
     baru.total_transaksi = 0;
 
     daftarPlg.push_back(baru);
