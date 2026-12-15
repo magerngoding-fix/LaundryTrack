@@ -1,0 +1,2462 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1280</width>
+    <height>820</height>
+   </rect>
+  </property>
+  <property name="minimumSize">
+   <size>
+    <width>1024</width>
+    <height>680</height>
+   </size>
+  </property>
+  <property name="windowTitle">
+   <string>LaundryTrack - Kasir &amp; Antrean Laundry</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="rootLayout">
+    <property name="spacing">
+     <number>0</number>
+    </property>
+    <property name="leftMargin">
+     <number>0</number>
+    </property>
+    <property name="topMargin">
+     <number>0</number>
+    </property>
+    <property name="rightMargin">
+     <number>0</number>
+    </property>
+    <property name="bottomMargin">
+     <number>0</number>
+    </property>
+    <item>
+     <widget class="QFrame" name="topHeaderBar">
+      <property name="minimumSize">
+       <size>
+        <width>0</width>
+        <height>66</height>
+       </size>
+      </property>
+      <layout class="QHBoxLayout" name="headerLayout">
+       <property name="spacing">
+        <number>14</number>
+       </property>
+       <property name="leftMargin">
+        <number>24</number>
+       </property>
+       <property name="topMargin">
+        <number>12</number>
+       </property>
+       <property name="rightMargin">
+        <number>24</number>
+       </property>
+       <property name="bottomMargin">
+        <number>12</number>
+       </property>
+       <item>
+        <widget class="QWidget" name="brandLogoHost" native="true">
+         <property name="minimumSize">
+          <size>
+           <width>40</width>
+           <height>40</height>
+          </size>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>40</width>
+           <height>40</height>
+          </size>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <layout class="QVBoxLayout" name="brandTitleLayout">
+         <property name="spacing">
+          <number>1</number>
+         </property>
+         <item>
+          <widget class="QLabel" name="appTitleLabel">
+           <property name="text">
+            <string>LaundryTrack</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QLabel" name="appSubtitleLabel">
+           <property name="text">
+            <string>Kasir &amp; Antrean Laundry (C++ / Qt 6)</string>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </item>
+       <item>
+        <spacer name="headerSpacer">
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>40</width>
+           <height>20</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item alignment="Qt::AlignVCenter">
+        <widget class="QPushButton" name="btnMuatUlangData">
+         <property name="text">
+          <string>Muat Ulang Data</string>
+         </property>
+         <property name="variant" stdset="0">
+          <string>outlineOcean</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </item>
+    <item>
+     <widget class="QWidget" name="workspaceContainer" native="true">
+      <layout class="QVBoxLayout" name="workspaceLayout">
+       <property name="spacing">
+        <number>12</number>
+       </property>
+       <property name="leftMargin">
+        <number>24</number>
+       </property>
+       <property name="topMargin">
+        <number>16</number>
+       </property>
+       <property name="rightMargin">
+        <number>24</number>
+       </property>
+       <property name="bottomMargin">
+        <number>20</number>
+       </property>
+       <item>
+        <widget class="QTabWidget" name="tabWidgetUtama">
+         <property name="currentIndex">
+          <number>0</number>
+         </property>
+         <property name="documentMode">
+          <bool>false</bool>
+         </property>
+         <widget class="QWidget" name="tabPelanggan">
+          <attribute name="title">
+           <string>Pelanggan</string>
+          </attribute>
+          <layout class="QHBoxLayout" name="tabPelangganLayout" stretch="4,7">
+           <property name="spacing">
+            <number>18</number>
+           </property>
+           <property name="leftMargin">
+            <number>0</number>
+           </property>
+           <property name="topMargin">
+            <number>6</number>
+           </property>
+           <property name="rightMargin">
+            <number>0</number>
+           </property>
+           <property name="bottomMargin">
+            <number>0</number>
+           </property>
+           <item>
+            <widget class="QFrame" name="cardTambahPelanggan">
+             <property name="minimumSize">
+              <size>
+               <width>340</width>
+               <height>0</height>
+              </size>
+             </property>
+             <property name="maximumSize">
+              <size>
+               <width>430</width>
+               <height>16777215</height>
+              </size>
+             </property>
+             <property name="card" stdset="0">
+              <bool>true</bool>
+             </property>
+             <layout class="QVBoxLayout" name="formPelangganLayout">
+              <property name="spacing">
+               <number>12</number>
+              </property>
+              <property name="leftMargin">
+               <number>22</number>
+              </property>
+              <property name="topMargin">
+               <number>20</number>
+              </property>
+              <property name="rightMargin">
+               <number>22</number>
+              </property>
+              <property name="bottomMargin">
+               <number>20</number>
+              </property>
+              <item>
+               <widget class="QLabel" name="titleTambahPelanggan">
+                <property name="text">
+                 <string>Tambah Pelanggan Baru</string>
+                </property>
+                <property name="role" stdset="0">
+                 <string>cardTitle</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QLabel" name="subtitleTambahPelanggan">
+                <property name="text">
+                 <string>ID dibuat otomatis dan langsung masuk ke pilihan Tab Pesanan Baru.</string>
+                </property>
+                <property name="wordWrap">
+                 <bool>true</bool>
+                </property>
+                <property name="role" stdset="0">
+                 <string>sectionSubtitle</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QFrame" name="bannerPelanggan">
+                <property name="visible">
+                 <bool>false</bool>
+                </property>
+                <property name="feedbackBanner" stdset="0">
+                 <bool>true</bool>
+                </property>
+                <property name="feedbackState" stdset="0">
+                 <string>info</string>
+                </property>
+                <layout class="QHBoxLayout" name="bannerPelangganLayout">
+                 <property name="leftMargin">
+                  <number>10</number>
+                 </property>
+                 <property name="topMargin">
+                  <number>6</number>
+                 </property>
+                 <property name="rightMargin">
+                  <number>10</number>
+                 </property>
+                 <property name="bottomMargin">
+                  <number>6</number>
+                 </property>
+                 <item>
+                  <widget class="QLabel" name="labelBannerPelanggan">
+                   <property name="text">
+                    <string/>
+                   </property>
+                   <property name="wordWrap">
+                    <bool>true</bool>
+                   </property>
+                  </widget>
+                 </item>
+                </layout>
+               </widget>
+              </item>
+              <item>
+               <widget class="QLabel" name="labelNamaPelanggan">
+                <property name="text">
+                 <string>Nama Pelanggan</string>
+                </property>
+                <property name="role" stdset="0">
+                 <string>fieldLabel</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QLineEdit" name="inputNamaPelanggan">
+                <property name="placeholderText">
+                 <string>Masukkan nama lengkap pelanggan</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QLabel" name="labelNoHp">
+                <property name="text">
+                 <string>Nomor HP / WhatsApp</string>
+                </property>
+                <property name="role" stdset="0">
+                 <string>fieldLabel</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QLineEdit" name="inputNoHp">
+                <property name="placeholderText">
+                 <string>Contoh: 081234567890</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QLabel" name="labelJudulIdOtomatis">
+                <property name="text">
+                 <string>ID Pelanggan Berikutnya</string>
+                </property>
+                <property name="role" stdset="0">
+                 <string>fieldLabel</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QFrame" name="idAutoContainer">
+                <layout class="QHBoxLayout" name="idAutoLayout">
+                 <property name="leftMargin">
+                  <number>12</number>
+                 </property>
+                 <property name="topMargin">
+                  <number>8</number>
+                 </property>
+                 <property name="rightMargin">
+                  <number>12</number>
+                 </property>
+                 <property name="bottomMargin">
+                  <number>8</number>
+                 </property>
+                 <item>
+                  <widget class="QLabel" name="labelIdOtomatis">
+                   <property name="text">
+                    <string>PLG004</string>
+                   </property>
+                  </widget>
+                 </item>
+                 <item>
+                  <spacer name="idAutoSpacer">
+                   <property name="orientation">
+                    <enum>Qt::Horizontal</enum>
+                   </property>
+                   <property name="sizeHint" stdset="0">
+                    <size>
+                     <width>40</width>
+                     <height>20</height>
+                    </size>
+                   </property>
+                  </spacer>
+                 </item>
+                 <item>
+                  <widget class="QLabel" name="badgeIdAuto">
+                   <property name="text">
+                    <string>Otomatis</string>
+                   </property>
+                   <property name="role" stdset="0">
+                    <string>badgeOcean</string>
+                   </property>
+                  </widget>
+                 </item>
+                </layout>
+               </widget>
+              </item>
+              <item>
+               <spacer name="formPelangganSpacer">
+                <property name="orientation">
+                 <enum>Qt::Vertical</enum>
+                </property>
+                <property name="sizeHint" stdset="0">
+                 <size>
+                  <width>20</width>
+                  <height>24</height>
+                 </size>
+                </property>
+               </spacer>
+              </item>
+              <item>
+               <widget class="QPushButton" name="btnSimpanPelanggan">
+                <property name="text">
+                 <string>Simpan Pelanggan</string>
+                </property>
+                <property name="variant" stdset="0">
+                 <string>primary</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QPushButton" name="btnBersihkanForm">
+                <property name="text">
+                 <string>Bersihkan Form</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QLabel" name="helperValidasiPelanggan">
+                <property name="text">
+                 <string>Validasi: nama dan nomor HP wajib diisi; tanda koma dibersihkan otomatis agar aman untuk berkas CSV.</string>
+                </property>
+                <property name="wordWrap">
+                 <bool>true</bool>
+                </property>
+                <property name="role" stdset="0">
+                 <string>helperText</string>
+                </property>
+               </widget>
+              </item>
+             </layout>
+            </widget>
+           </item>
+           <item>
+            <widget class="QFrame" name="cardDaftarPelanggan">
+             <property name="card" stdset="0">
+              <bool>true</bool>
+             </property>
+             <layout class="QVBoxLayout" name="daftarPelangganLayout">
+              <property name="spacing">
+               <number>14</number>
+              </property>
+              <property name="leftMargin">
+               <number>22</number>
+              </property>
+              <property name="topMargin">
+               <number>20</number>
+              </property>
+              <property name="rightMargin">
+               <number>22</number>
+              </property>
+              <property name="bottomMargin">
+               <number>20</number>
+              </property>
+              <item>
+               <layout class="QHBoxLayout" name="headerDaftarPelanggan">
+                <item>
+                 <widget class="QLabel" name="titleDaftarPelanggan">
+                  <property name="text">
+                   <string>Daftar Pelanggan Terdaftar</string>
+                  </property>
+                  <property name="role" stdset="0">
+                   <string>cardTitle</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <spacer name="spacerDaftarPelanggan">
+                  <property name="orientation">
+                   <enum>Qt::Horizontal</enum>
+                  </property>
+                  <property name="sizeHint" stdset="0">
+                   <size>
+                    <width>40</width>
+                    <height>20</height>
+                   </size>
+                  </property>
+                 </spacer>
+                </item>
+                <item>
+                 <widget class="QLabel" name="badgeJumlahPelanggan">
+                  <property name="text">
+                   <string>3 Pelanggan</string>
+                  </property>
+                  <property name="role" stdset="0">
+                   <string>badgeNeutral</string>
+                  </property>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <widget class="QStackedWidget" name="stackPelanggan">
+                <property name="currentIndex">
+                 <number>0</number>
+                </property>
+                <widget class="QWidget" name="pagePelangganTable">
+                 <layout class="QVBoxLayout" name="pagePelangganTableLayout">
+                  <property name="leftMargin">
+                   <number>0</number>
+                  </property>
+                  <property name="topMargin">
+                   <number>0</number>
+                  </property>
+                  <property name="rightMargin">
+                   <number>0</number>
+                  </property>
+                  <property name="bottomMargin">
+                   <number>0</number>
+                  </property>
+                  <item>
+                   <widget class="QTableWidget" name="tablePelanggan">
+                    <property name="alternatingRowColors">
+                     <bool>false</bool>
+                    </property>
+                    <property name="selectionMode">
+                     <enum>QAbstractItemView::SingleSelection</enum>
+                    </property>
+                    <property name="selectionBehavior">
+                     <enum>QAbstractItemView::SelectRows</enum>
+                    </property>
+                    <property name="editTriggers">
+                     <set>QAbstractItemView::NoEditTriggers</set>
+                    </property>
+                    <property name="columnCount">
+                     <number>4</number>
+                    </property>
+                    <column>
+                     <property name="text">
+                      <string>ID</string>
+                     </property>
+                    </column>
+                    <column>
+                     <property name="text">
+                      <string>NAMA PELANGGAN</string>
+                     </property>
+                    </column>
+                    <column>
+                     <property name="text">
+                      <string>NO. HP / WA</string>
+                     </property>
+                    </column>
+                    <column>
+                     <property name="text">
+                      <string>TRANSAKSI</string>
+                     </property>
+                    </column>
+                   </widget>
+                  </item>
+                 </layout>
+                </widget>
+                <widget class="QWidget" name="pagePelangganEmpty">
+                 <layout class="QVBoxLayout" name="pagePelangganEmptyLayout">
+                  <item>
+                   <widget class="QFrame" name="boxPelangganEmpty">
+                    <property name="stateBox" stdset="0">
+                     <bool>true</bool>
+                    </property>
+                    <layout class="QVBoxLayout" name="boxPelangganEmptyLayout">
+                     <property name="spacing">
+                      <number>12</number>
+                     </property>
+                     <item>
+                      <spacer name="pelEmptyTopSpacer">
+                       <property name="orientation">
+                        <enum>Qt::Vertical</enum>
+                       </property>
+                       <property name="sizeHint" stdset="0">
+                        <size><width>20</width><height>40</height></size>
+                       </property>
+                      </spacer>
+                     </item>
+                     <item>
+                      <widget class="QLabel" name="labelPelangganEmptyTitle">
+                       <property name="text">
+                        <string>Belum ada pelanggan terdaftar</string>
+                       </property>
+                       <property name="alignment">
+                        <set>Qt::AlignCenter</set>
+                       </property>
+                       <property name="role" stdset="0">
+                        <string>cardTitle</string>
+                       </property>
+                      </widget>
+                     </item>
+                     <item>
+                      <widget class="QLabel" name="labelPelangganEmptyDesc">
+                       <property name="text">
+                        <string>Daftar pelanggan kosong. Tambahkan pelanggan pertama melalui formulir di sebelah kiri agar bisa dipilih saat mencatat pesanan.</string>
+                       </property>
+                       <property name="alignment">
+                        <set>Qt::AlignCenter</set>
+                       </property>
+                       <property name="wordWrap">
+                        <bool>true</bool>
+                       </property>
+                       <property name="role" stdset="0">
+                        <string>helperText</string>
+                       </property>
+                      </widget>
+                     </item>
+                     <item alignment="Qt::AlignHCenter">
+                      <widget class="QPushButton" name="btnFokusFormPelanggan">
+                       <property name="text">
+                        <string>Isi Form Pelanggan Pertama</string>
+                       </property>
+                       <property name="variant" stdset="0">
+                        <string>primary</string>
+                       </property>
+                      </widget>
+                     </item>
+                     <item>
+                      <spacer name="pelEmptyBottomSpacer">
+                       <property name="orientation">
+                        <enum>Qt::Vertical</enum>
+                       </property>
+                       <property name="sizeHint" stdset="0">
+                        <size><width>20</width><height>40</height></size>
+                       </property>
+                      </spacer>
+                     </item>
+                    </layout>
+                   </widget>
+                  </item>
+                 </layout>
+                </widget>
+                <widget class="QWidget" name="pagePelangganLoading">
+                 <layout class="QVBoxLayout" name="pagePelangganLoadingLayout">
+                  <item>
+                   <widget class="QFrame" name="boxPelangganLoading">
+                    <property name="stateBox" stdset="0">
+                     <bool>true</bool>
+                    </property>
+                    <layout class="QVBoxLayout" name="boxPelangganLoadingLayout">
+                     <item>
+                      <widget class="QLabel" name="labelPelangganLoading">
+                       <property name="text">
+                        <string>Memuat daftar pelanggan dari sumber data...</string>
+                       </property>
+                       <property name="alignment">
+                        <set>Qt::AlignCenter</set>
+                       </property>
+                       <property name="role" stdset="0">
+                        <string>fieldLabel</string>
+                       </property>
+                      </widget>
+                     </item>
+                    </layout>
+                   </widget>
+                  </item>
+                 </layout>
+                </widget>
+               </widget>
+              </item>
+              <item>
+               <widget class="QFrame" name="footerStripPelanggan">
+                <layout class="QHBoxLayout" name="footerStripLayout">
+                 <property name="leftMargin">
+                  <number>14</number>
+                 </property>
+                 <property name="topMargin">
+                  <number>10</number>
+                 </property>
+                 <property name="rightMargin">
+                  <number>14</number>
+                 </property>
+                 <property name="bottomMargin">
+                  <number>10</number>
+                 </property>
+                 <item>
+                  <widget class="QLabel" name="labelSumberPelanggan">
+                   <property name="text">
+                    <string>Target berkas: pelanggan.csv (stub pratinjau UI)</string>
+                   </property>
+                   <property name="role" stdset="0">
+                    <string>helperText</string>
+                   </property>
+                  </widget>
+                 </item>
+                 <item>
+                  <spacer name="footerStripSpacer">
+                   <property name="orientation">
+                    <enum>Qt::Horizontal</enum>
+                   </property>
+                   <property name="sizeHint" stdset="0">
+                    <size>
+                     <width>40</width>
+                     <height>20</height>
+                    </size>
+                   </property>
+                  </spacer>
+                 </item>
+                 <item>
+                  <widget class="QLabel" name="labelSinkronPelanggan">
+                   <property name="text">
+                    <string>Sinkron otomatis ke Tab Pesanan Baru</string>
+                   </property>
+                   <property name="role" stdset="0">
+                    <string>badgeOcean</string>
+                   </property>
+                  </widget>
+                 </item>
+                </layout>
+               </widget>
+              </item>
+             </layout>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+         <widget class="QWidget" name="tabPesananBaru">
+          <attribute name="title">
+           <string>Pesanan Baru</string>
+          </attribute>
+          <layout class="QHBoxLayout" name="tabPesananLayout" stretch="5,5">
+           <property name="spacing">
+            <number>18</number>
+           </property>
+           <property name="leftMargin">
+            <number>0</number>
+           </property>
+           <property name="topMargin">
+            <number>6</number>
+           </property>
+           <property name="rightMargin">
+            <number>0</number>
+           </property>
+           <property name="bottomMargin">
+            <number>0</number>
+           </property>
+           <item>
+            <widget class="QFrame" name="cardInputPesanan">
+             <property name="card" stdset="0">
+              <bool>true</bool>
+             </property>
+             <layout class="QVBoxLayout" name="inputPesananLayout">
+              <property name="spacing">
+               <number>12</number>
+              </property>
+              <property name="leftMargin">
+               <number>22</number>
+              </property>
+              <property name="topMargin">
+               <number>20</number>
+              </property>
+              <property name="rightMargin">
+               <number>22</number>
+              </property>
+              <property name="bottomMargin">
+               <number>20</number>
+              </property>
+              <item>
+               <layout class="QHBoxLayout" name="headerInputPesanan">
+                <item>
+                 <widget class="QLabel" name="titleInputPesanan">
+                  <property name="text">
+                   <string>Input Pesanan Laundry</string>
+                  </property>
+                  <property name="role" stdset="0">
+                   <string>cardTitle</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <spacer name="spacerInputPesanan">
+                  <property name="orientation">
+                   <enum>Qt::Horizontal</enum>
+                  </property>
+                  <property name="sizeHint" stdset="0">
+                   <size>
+                    <width>40</width>
+                    <height>20</height>
+                   </size>
+                  </property>
+                 </spacer>
+                </item>
+                <item>
+                 <widget class="QLabel" name="badgeTarifAuto">
+                  <property name="text">
+                   <string>Tarif Otomatis</string>
+                  </property>
+                  <property name="role" stdset="0">
+                   <string>badgeViolet</string>
+                  </property>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <widget class="QFrame" name="bannerPesanan">
+                <property name="visible">
+                 <bool>false</bool>
+                </property>
+                <property name="feedbackBanner" stdset="0">
+                 <bool>true</bool>
+                </property>
+                <property name="feedbackState" stdset="0">
+                 <string>info</string>
+                </property>
+                <layout class="QHBoxLayout" name="bannerPesananLayout">
+                 <property name="leftMargin">
+                  <number>10</number>
+                 </property>
+                 <property name="topMargin">
+                  <number>6</number>
+                 </property>
+                 <property name="rightMargin">
+                  <number>10</number>
+                 </property>
+                 <property name="bottomMargin">
+                  <number>6</number>
+                 </property>
+                 <item>
+                  <widget class="QLabel" name="labelBannerPesanan">
+                   <property name="text">
+                    <string/>
+                   </property>
+                   <property name="wordWrap">
+                    <bool>true</bool>
+                   </property>
+                  </widget>
+                 </item>
+                </layout>
+               </widget>
+              </item>
+              <item>
+               <widget class="QLabel" name="labelPilihPelanggan">
+                <property name="text">
+                 <string>Pilih Pelanggan</string>
+                </property>
+                <property name="role" stdset="0">
+                 <string>fieldLabel</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QComboBox" name="comboPilihPelanggan"/>
+              </item>
+              <item>
+               <widget class="QLabel" name="labelJenisLayanan">
+                <property name="text">
+                 <string>Jenis Paket Layanan</string>
+                </property>
+                <property name="role" stdset="0">
+                 <string>fieldLabel</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QComboBox" name="comboJenisLayanan">
+                <item>
+                 <property name="text">
+                  <string>Ekspres · Rp12.000/kg · Selesai 6 jam</string>
+                 </property>
+                </item>
+                <item>
+                 <property name="text">
+                  <string>Kilat · Rp9.000/kg · Selesai 24 jam</string>
+                 </property>
+                </item>
+                <item>
+                 <property name="text">
+                  <string>Reguler · Rp6.000/kg · Selesai 48 jam</string>
+                 </property>
+                </item>
+               </widget>
+              </item>
+              <item>
+               <layout class="QHBoxLayout" name="rowBeratBayar" stretch="1,1">
+                <property name="spacing">
+                 <number>14</number>
+                </property>
+                <item>
+                 <layout class="QVBoxLayout" name="colBerat">
+                  <property name="spacing">
+                   <number>6</number>
+                  </property>
+                  <item>
+                   <widget class="QLabel" name="labelBeratKg">
+                    <property name="text">
+                     <string>Berat Cucian (kg)</string>
+                    </property>
+                    <property name="role" stdset="0">
+                     <string>fieldLabel</string>
+                    </property>
+                   </widget>
+                  </item>
+                  <item>
+                   <widget class="QDoubleSpinBox" name="spinBeratKg">
+                    <property name="suffix">
+                     <string> kg</string>
+                    </property>
+                    <property name="decimals">
+                     <number>2</number>
+                    </property>
+                    <property name="minimum">
+                     <double>0.000000000000000</double>
+                    </property>
+                    <property name="maximum">
+                     <double>100.000000000000000</double>
+                    </property>
+                    <property name="singleStep">
+                     <double>0.500000000000000</double>
+                    </property>
+                    <property name="value">
+                     <double>3.500000000000000</double>
+                    </property>
+                   </widget>
+                  </item>
+                 </layout>
+                </item>
+                <item>
+                 <layout class="QVBoxLayout" name="colBayar">
+                  <property name="spacing">
+                   <number>6</number>
+                  </property>
+                  <item>
+                   <widget class="QLabel" name="labelPembayaranAwal">
+                    <property name="text">
+                     <string>Pembayaran Awal</string>
+                    </property>
+                    <property name="role" stdset="0">
+                     <string>fieldLabel</string>
+                    </property>
+                   </widget>
+                  </item>
+                  <item>
+                   <widget class="QCheckBox" name="checkBayarLunas">
+                    <property name="text">
+                     <string>Bayar Lunas</string>
+                    </property>
+                    <property name="checked">
+                     <bool>true</bool>
+                    </property>
+                   </widget>
+                  </item>
+                 </layout>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <spacer name="inputPesananSpacer">
+                <property name="orientation">
+                 <enum>Qt::Vertical</enum>
+                </property>
+                <property name="sizeHint" stdset="0">
+                 <size>
+                  <width>20</width>
+                  <height>30</height>
+                 </size>
+                </property>
+               </spacer>
+              </item>
+              <item>
+               <layout class="QHBoxLayout" name="rowTombolPesanan" stretch="4,6">
+                <property name="spacing">
+                 <number>12</number>
+                </property>
+                <item>
+                 <widget class="QPushButton" name="btnHitungTarif">
+                  <property name="text">
+                   <string>Hitung Tarif</string>
+                  </property>
+                  <property name="variant" stdset="0">
+                   <string>outlineOcean</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QPushButton" name="btnSimpanPesanan">
+                  <property name="text">
+                   <string>Simpan Pesanan</string>
+                  </property>
+                  <property name="variant" stdset="0">
+                   <string>primary</string>
+                  </property>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <widget class="QLabel" name="helperValidasiPesanan">
+                <property name="text">
+                 <string>Validasi: pelanggan wajib dipilih dan berat timbangan harus lebih dari 0 kg.</string>
+                </property>
+                <property name="alignment">
+                 <set>Qt::AlignCenter</set>
+                </property>
+                <property name="wordWrap">
+                 <bool>true</bool>
+                </property>
+                <property name="role" stdset="0">
+                 <string>helperText</string>
+                </property>
+               </widget>
+              </item>
+             </layout>
+            </widget>
+           </item>
+           <item>
+            <widget class="QFrame" name="cardPratinjauNota">
+             <property name="card" stdset="0">
+              <bool>true</bool>
+             </property>
+             <layout class="QVBoxLayout" name="pratinjauNotaLayout">
+              <property name="spacing">
+               <number>14</number>
+              </property>
+              <property name="leftMargin">
+               <number>22</number>
+              </property>
+              <property name="topMargin">
+               <number>20</number>
+              </property>
+              <property name="rightMargin">
+               <number>22</number>
+              </property>
+              <property name="bottomMargin">
+               <number>20</number>
+              </property>
+              <item>
+               <layout class="QHBoxLayout" name="headerPratinjauNota">
+                <item>
+                 <widget class="QLabel" name="titlePratinjauNota">
+                  <property name="text">
+                   <string>Pratinjau Nota Pesanan</string>
+                  </property>
+                  <property name="role" stdset="0">
+                   <string>cardTitle</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <spacer name="spacerPratinjauNota">
+                  <property name="orientation">
+                   <enum>Qt::Horizontal</enum>
+                  </property>
+                  <property name="sizeHint" stdset="0">
+                   <size>
+                    <width>40</width>
+                    <height>20</height>
+                   </size>
+                  </property>
+                 </spacer>
+                </item>
+                <item>
+                 <widget class="QLabel" name="labelKodeNotaPreview">
+                  <property name="text">
+                   <string>NT-004</string>
+                  </property>
+                  <property name="role" stdset="0">
+                   <string>badgeOcean</string>
+                  </property>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <layout class="QGridLayout" name="gridRingkasanNota">
+                <property name="verticalSpacing">
+                 <number>10</number>
+                </property>
+                <item row="0" column="0">
+                 <widget class="QLabel" name="lblKeyPelanggan">
+                  <property name="text">
+                   <string>Pelanggan</string>
+                  </property>
+                  <property name="role" stdset="0">
+                   <string>helperText</string>
+                  </property>
+                 </widget>
+                </item>
+                <item row="0" column="1" alignment="Qt::AlignRight">
+                 <widget class="QLabel" name="labelPreviewPelanggan">
+                  <property name="text">
+                   <string>Rina Safitri (PLG001)</string>
+                  </property>
+                  <property name="role" stdset="0">
+                   <string>fieldLabel</string>
+                  </property>
+                 </widget>
+                </item>
+                <item row="1" column="0">
+                 <widget class="QLabel" name="lblKeyPaket">
+                  <property name="text">
+                   <string>Paket Layanan</string>
+                  </property>
+                  <property name="role" stdset="0">
+                   <string>helperText</string>
+                  </property>
+                 </widget>
+                </item>
+                <item row="1" column="1" alignment="Qt::AlignRight">
+                 <widget class="QLabel" name="labelPreviewPaket">
+                  <property name="text">
+                   <string>Ekspres</string>
+                  </property>
+                  <property name="role" stdset="0">
+                   <string>badgeViolet</string>
+                  </property>
+                 </widget>
+                </item>
+                <item row="2" column="0">
+                 <widget class="QLabel" name="lblKeyKalkulasi">
+                  <property name="text">
+                   <string>Kalkulasi</string>
+                  </property>
+                  <property name="role" stdset="0">
+                   <string>helperText</string>
+                  </property>
+                 </widget>
+                </item>
+                <item row="2" column="1" alignment="Qt::AlignRight">
+                 <widget class="QLabel" name="labelPreviewKalkulasi">
+                  <property name="text">
+                   <string>3,5 kg x Rp12.000</string>
+                  </property>
+                  <property name="role" stdset="0">
+                   <string>fieldLabel</string>
+                  </property>
+                 </widget>
+                </item>
+                <item row="3" column="0">
+                 <widget class="QLabel" name="lblKeyEstimasi">
+                  <property name="text">
+                   <string>Estimasi Selesai</string>
+                  </property>
+                  <property name="role" stdset="0">
+                   <string>helperText</string>
+                  </property>
+                 </widget>
+                </item>
+                <item row="3" column="1" alignment="Qt::AlignRight">
+                 <widget class="QLabel" name="labelPreviewDeadline">
+                  <property name="text">
+                   <string>6 jam deadline</string>
+                  </property>
+                  <property name="role" stdset="0">
+                   <string>badgeAmber</string>
+                  </property>
+                 </widget>
+                </item>
+                <item row="4" column="0">
+                 <widget class="QLabel" name="lblKeyStatusAwal">
+                  <property name="text">
+                   <string>Status Awal</string>
+                  </property>
+                  <property name="role" stdset="0">
+                   <string>helperText</string>
+                  </property>
+                 </widget>
+                </item>
+                <item row="4" column="1" alignment="Qt::AlignRight">
+                 <widget class="QLabel" name="labelPreviewStatusAwal">
+                  <property name="text">
+                   <string>Menunggu</string>
+                  </property>
+                  <property name="role" stdset="0">
+                   <string>badgeNeutral</string>
+                  </property>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <widget class="QFrame" name="boxTotalTagihan">
+                <layout class="QHBoxLayout" name="totalTagihanLayout">
+                 <property name="leftMargin">
+                  <number>18</number>
+                 </property>
+                 <property name="topMargin">
+                  <number>16</number>
+                 </property>
+                 <property name="rightMargin">
+                  <number>18</number>
+                 </property>
+                 <property name="bottomMargin">
+                  <number>16</number>
+                 </property>
+                 <item>
+                  <layout class="QVBoxLayout" name="totalLeftLayout">
+                   <property name="spacing">
+                    <number>4</number>
+                   </property>
+                   <item>
+                    <widget class="QLabel" name="labelTotalCaption">
+                     <property name="text">
+                      <string>TOTAL TAGIHAN</string>
+                     </property>
+                    </widget>
+                   </item>
+                   <item>
+                    <widget class="QLabel" name="labelTotalHargaPreview">
+                     <property name="text">
+                      <string>Rp42.000</string>
+                     </property>
+                    </widget>
+                   </item>
+                  </layout>
+                 </item>
+                 <item>
+                  <spacer name="totalSpacer">
+                   <property name="orientation">
+                    <enum>Qt::Horizontal</enum>
+                   </property>
+                   <property name="sizeHint" stdset="0">
+                    <size>
+                     <width>40</width>
+                     <height>20</height>
+                    </size>
+                   </property>
+                  </spacer>
+                 </item>
+                 <item alignment="Qt::AlignVCenter">
+                  <widget class="QLabel" name="labelStatusBayarPreview">
+                   <property name="text">
+                    <string>Lunas</string>
+                   </property>
+                  </widget>
+                 </item>
+                </layout>
+               </widget>
+              </item>
+              <item>
+               <spacer name="pratinjauSpacer">
+                <property name="orientation">
+                 <enum>Qt::Vertical</enum>
+                </property>
+                <property name="sizeHint" stdset="0">
+                 <size>
+                  <width>20</width>
+                  <height>18</height>
+                 </size>
+                </property>
+               </spacer>
+              </item>
+              <item>
+               <widget class="QLabel" name="labelAcuanTarif">
+                <property name="text">
+                 <string>Acuan Tarif Paket (klik untuk memilih cepat)</string>
+                </property>
+                <property name="role" stdset="0">
+                 <string>kpiLabel</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <layout class="QHBoxLayout" name="rowAcuanTarif">
+                <property name="spacing">
+                 <number>10</number>
+                </property>
+                <item>
+                 <widget class="QPushButton" name="btnPilihReguler">
+                  <property name="text">
+                   <string>Reguler
+Rp6.000/kg
+48 jam</string>
+                  </property>
+                  <property name="variant" stdset="0">
+                   <string>tierCard</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QPushButton" name="btnPilihKilat">
+                  <property name="text">
+                   <string>Kilat
+Rp9.000/kg
+24 jam</string>
+                  </property>
+                  <property name="variant" stdset="0">
+                   <string>tierCard</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QPushButton" name="btnPilihEkspres">
+                  <property name="text">
+                   <string>Ekspres
+Rp12.000/kg
+6 jam</string>
+                  </property>
+                  <property name="variant" stdset="0">
+                   <string>tierCard</string>
+                  </property>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+             </layout>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+         <widget class="QWidget" name="tabAntrean">
+          <attribute name="title">
+           <string>Antrean &amp;&amp; Nota</string>
+          </attribute>
+          <layout class="QVBoxLayout" name="tabAntreanLayout" stretch="0,1,0">
+           <property name="spacing">
+            <number>14</number>
+           </property>
+           <property name="leftMargin">
+            <number>0</number>
+           </property>
+           <property name="topMargin">
+            <number>6</number>
+           </property>
+           <property name="rightMargin">
+            <number>0</number>
+           </property>
+           <property name="bottomMargin">
+            <number>0</number>
+           </property>
+           <item>
+            <widget class="QFrame" name="cardToolbarAntrean">
+             <property name="card" stdset="0">
+              <bool>true</bool>
+             </property>
+             <layout class="QHBoxLayout" name="toolbarAntreanLayout" stretch="4,0,0,0,0">
+              <property name="spacing">
+               <number>10</number>
+              </property>
+              <property name="leftMargin">
+               <number>16</number>
+              </property>
+              <property name="topMargin">
+               <number>12</number>
+              </property>
+              <property name="rightMargin">
+               <number>16</number>
+              </property>
+              <property name="bottomMargin">
+               <number>12</number>
+              </property>
+              <item>
+               <widget class="QLineEdit" name="inputCariNota">
+                <property name="placeholderText">
+                 <string>Cari kode nota (NT-001) atau nama pelanggan...</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QPushButton" name="btnCariNota">
+                <property name="text">
+                 <string>Cari</string>
+                </property>
+                <property name="variant" stdset="0">
+                 <string>primary</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QComboBox" name="comboFilterStatus">
+                <property name="minimumSize">
+                 <size>
+                  <width>155</width>
+                  <height>0</height>
+                 </size>
+                </property>
+                <item>
+                 <property name="text">
+                  <string>Status: Semua</string>
+                 </property>
+                </item>
+                <item>
+                 <property name="text">
+                  <string>Menunggu</string>
+                 </property>
+                </item>
+                <item>
+                 <property name="text">
+                  <string>Dicuci</string>
+                 </property>
+                </item>
+                <item>
+                 <property name="text">
+                  <string>Selesai</string>
+                 </property>
+                </item>
+                <item>
+                 <property name="text">
+                  <string>Diambil</string>
+                 </property>
+                </item>
+               </widget>
+              </item>
+              <item>
+               <widget class="QCheckBox" name="checkBelumLunas">
+                <property name="text">
+                 <string>Belum Lunas</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QPushButton" name="btnUrutkanDeadline">
+                <property name="text">
+                 <string>Urutkan Deadline</string>
+                </property>
+                <property name="variant" stdset="0">
+                 <string>outlineOcean</string>
+                </property>
+               </widget>
+              </item>
+             </layout>
+            </widget>
+           </item>
+           <item>
+            <widget class="QFrame" name="cardDaftarAntrean">
+             <property name="card" stdset="0">
+              <bool>true</bool>
+             </property>
+             <layout class="QVBoxLayout" name="daftarAntreanLayout">
+              <property name="spacing">
+               <number>12</number>
+              </property>
+              <property name="leftMargin">
+               <number>20</number>
+              </property>
+              <property name="topMargin">
+               <number>16</number>
+              </property>
+              <property name="rightMargin">
+               <number>20</number>
+              </property>
+              <property name="bottomMargin">
+               <number>16</number>
+              </property>
+              <item>
+               <layout class="QHBoxLayout" name="headerDaftarAntrean">
+                <item>
+                 <widget class="QLabel" name="titleDaftarAntrean">
+                  <property name="text">
+                   <string>Daftar Antrean Prioritas</string>
+                  </property>
+                  <property name="role" stdset="0">
+                   <string>cardTitle</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <spacer name="spacerDaftarAntrean">
+                  <property name="orientation">
+                   <enum>Qt::Horizontal</enum>
+                  </property>
+                  <property name="sizeHint" stdset="0">
+                   <size>
+                    <width>40</width>
+                    <height>20</height>
+                   </size>
+                  </property>
+                 </spacer>
+                </item>
+                <item>
+                 <widget class="QLabel" name="badgeUrutanAntrean">
+                  <property name="text">
+                   <string>Urutan: Default</string>
+                  </property>
+                  <property name="role" stdset="0">
+                   <string>badgeOcean</string>
+                  </property>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <widget class="QFrame" name="bannerAntrean">
+                <property name="visible">
+                 <bool>false</bool>
+                </property>
+                <property name="feedbackBanner" stdset="0">
+                 <bool>true</bool>
+                </property>
+                <property name="feedbackState" stdset="0">
+                 <string>info</string>
+                </property>
+                <layout class="QHBoxLayout" name="bannerAntreanLayout">
+                 <property name="leftMargin">
+                  <number>10</number>
+                 </property>
+                 <property name="topMargin">
+                  <number>6</number>
+                 </property>
+                 <property name="rightMargin">
+                  <number>10</number>
+                 </property>
+                 <property name="bottomMargin">
+                  <number>6</number>
+                 </property>
+                 <item>
+                  <widget class="QLabel" name="labelBannerAntrean">
+                   <property name="text">
+                    <string/>
+                   </property>
+                   <property name="wordWrap">
+                    <bool>true</bool>
+                   </property>
+                  </widget>
+                 </item>
+                </layout>
+               </widget>
+              </item>
+              <item>
+               <widget class="QStackedWidget" name="stackAntrean">
+                <property name="currentIndex">
+                 <number>0</number>
+                </property>
+                <widget class="QWidget" name="pageAntreanTable">
+                 <layout class="QVBoxLayout" name="pageAntreanTableLayout">
+                  <property name="leftMargin">
+                   <number>0</number>
+                  </property>
+                  <property name="topMargin">
+                   <number>0</number>
+                  </property>
+                  <property name="rightMargin">
+                   <number>0</number>
+                  </property>
+                  <property name="bottomMargin">
+                   <number>0</number>
+                  </property>
+                  <item>
+                   <widget class="QTableWidget" name="tableAntrean">
+                    <property name="selectionMode">
+                     <enum>QAbstractItemView::SingleSelection</enum>
+                    </property>
+                    <property name="selectionBehavior">
+                     <enum>QAbstractItemView::SelectRows</enum>
+                    </property>
+                    <property name="editTriggers">
+                     <set>QAbstractItemView::NoEditTriggers</set>
+                    </property>
+                    <property name="columnCount">
+                     <number>8</number>
+                    </property>
+                    <column>
+                     <property name="text">
+                      <string>KODE NOTA</string>
+                     </property>
+                    </column>
+                    <column>
+                     <property name="text">
+                      <string>PELANGGAN</string>
+                     </property>
+                    </column>
+                    <column>
+                     <property name="text">
+                      <string>LAYANAN</string>
+                     </property>
+                    </column>
+                    <column>
+                     <property name="text">
+                      <string>BERAT</string>
+                     </property>
+                    </column>
+                    <column>
+                     <property name="text">
+                      <string>TOTAL</string>
+                     </property>
+                    </column>
+                    <column>
+                     <property name="text">
+                      <string>DEADLINE</string>
+                     </property>
+                    </column>
+                    <column>
+                     <property name="text">
+                      <string>STATUS CUCIAN</string>
+                     </property>
+                    </column>
+                    <column>
+                     <property name="text">
+                      <string>PEMBAYARAN</string>
+                     </property>
+                    </column>
+                   </widget>
+                  </item>
+                 </layout>
+                </widget>
+                <widget class="QWidget" name="pageAntreanEmpty">
+                 <layout class="QVBoxLayout" name="pageAntreanEmptyLayout">
+                  <item>
+                   <widget class="QFrame" name="boxAntreanEmpty">
+                    <property name="stateBox" stdset="0">
+                     <bool>true</bool>
+                    </property>
+                    <layout class="QVBoxLayout" name="boxAntreanEmptyLayout">
+                     <property name="spacing">
+                      <number>12</number>
+                     </property>
+                     <item>
+                      <spacer name="antEmptyTopSpacer">
+                       <property name="orientation">
+                        <enum>Qt::Vertical</enum>
+                       </property>
+                       <property name="sizeHint" stdset="0">
+                        <size><width>20</width><height>40</height></size>
+                       </property>
+                      </spacer>
+                     </item>
+                     <item>
+                      <widget class="QLabel" name="labelAntreanEmptyTitle">
+                       <property name="text">
+                        <string>Tidak ada nota yang cocok</string>
+                       </property>
+                       <property name="alignment">
+                        <set>Qt::AlignCenter</set>
+                       </property>
+                       <property name="role" stdset="0">
+                        <string>cardTitle</string>
+                       </property>
+                      </widget>
+                     </item>
+                     <item>
+                      <widget class="QLabel" name="labelAntreanEmptyDesc">
+                       <property name="text">
+                        <string>Tidak ditemukan pesanan untuk kata kunci atau filter status saat ini. Reset filter untuk menampilkan semua antrean.</string>
+                       </property>
+                       <property name="alignment">
+                        <set>Qt::AlignCenter</set>
+                       </property>
+                       <property name="wordWrap">
+                        <bool>true</bool>
+                       </property>
+                       <property name="role" stdset="0">
+                        <string>helperText</string>
+                       </property>
+                      </widget>
+                     </item>
+                     <item alignment="Qt::AlignHCenter">
+                      <widget class="QPushButton" name="btnResetFilterAntrean">
+                       <property name="text">
+                        <string>Reset Filter &amp;&amp; Pencarian</string>
+                       </property>
+                       <property name="variant" stdset="0">
+                        <string>primary</string>
+                       </property>
+                      </widget>
+                     </item>
+                     <item>
+                      <spacer name="antEmptyBottomSpacer">
+                       <property name="orientation">
+                        <enum>Qt::Vertical</enum>
+                       </property>
+                       <property name="sizeHint" stdset="0">
+                        <size><width>20</width><height>40</height></size>
+                       </property>
+                      </spacer>
+                     </item>
+                    </layout>
+                   </widget>
+                  </item>
+                 </layout>
+                </widget>
+                <widget class="QWidget" name="pageAntreanLoading">
+                 <layout class="QVBoxLayout" name="pageAntreanLoadingLayout">
+                  <item>
+                   <widget class="QFrame" name="boxAntreanLoading">
+                    <property name="stateBox" stdset="0">
+                     <bool>true</bool>
+                    </property>
+                    <layout class="QVBoxLayout" name="boxAntreanLoadingLayout">
+                     <item>
+                      <widget class="QLabel" name="labelAntreanLoading">
+                       <property name="text">
+                        <string>Memuat dan menyaring daftar antrean...</string>
+                       </property>
+                       <property name="alignment">
+                        <set>Qt::AlignCenter</set>
+                       </property>
+                       <property name="role" stdset="0">
+                        <string>fieldLabel</string>
+                       </property>
+                      </widget>
+                     </item>
+                    </layout>
+                   </widget>
+                  </item>
+                 </layout>
+                </widget>
+               </widget>
+              </item>
+             </layout>
+            </widget>
+           </item>
+           <item>
+            <widget class="QFrame" name="cardAksiNota">
+             <property name="card" stdset="0">
+              <bool>true</bool>
+             </property>
+             <layout class="QHBoxLayout" name="aksiNotaLayout">
+              <property name="spacing">
+               <number>12</number>
+              </property>
+              <property name="leftMargin">
+               <number>18</number>
+              </property>
+              <property name="topMargin">
+               <number>14</number>
+              </property>
+              <property name="rightMargin">
+               <number>18</number>
+              </property>
+              <property name="bottomMargin">
+               <number>14</number>
+              </property>
+              <item>
+               <layout class="QVBoxLayout" name="selectedNotaInfoLayout">
+                <property name="spacing">
+                 <number>2</number>
+                </property>
+                <item>
+                 <widget class="QLabel" name="labelCaptionNotaTerpilih">
+                  <property name="text">
+                   <string>NOTA TERPILIH</string>
+                  </property>
+                  <property name="role" stdset="0">
+                   <string>kpiLabel</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QLabel" name="labelNotaTerpilih">
+                  <property name="text">
+                   <string>Belum ada nota dipilih</string>
+                  </property>
+                  <property name="role" stdset="0">
+                   <string>fieldLabel</string>
+                  </property>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <widget class="QLineEdit" name="inputKodeNotaAksi">
+                <property name="maximumSize">
+                 <size>
+                  <width>130</width>
+                  <height>16777215</height>
+                 </size>
+                </property>
+                <property name="placeholderText">
+                 <string>Kode nota</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <spacer name="aksiNotaSpacer">
+                <property name="orientation">
+                 <enum>Qt::Horizontal</enum>
+                </property>
+                <property name="sizeHint" stdset="0">
+                 <size>
+                  <width>24</width>
+                  <height>20</height>
+                 </size>
+                </property>
+               </spacer>
+              </item>
+              <item>
+               <widget class="QComboBox" name="comboUbahStatus">
+                <property name="minimumSize">
+                 <size>
+                  <width>145</width>
+                  <height>0</height>
+                 </size>
+                </property>
+                <item>
+                 <property name="text">
+                  <string>Menunggu</string>
+                 </property>
+                </item>
+                <item>
+                 <property name="text">
+                  <string>Dicuci</string>
+                 </property>
+                </item>
+                <item>
+                 <property name="text">
+                  <string>Selesai</string>
+                 </property>
+                </item>
+                <item>
+                 <property name="text">
+                  <string>Diambil</string>
+                 </property>
+                </item>
+               </widget>
+              </item>
+              <item>
+               <widget class="QPushButton" name="btnUpdateStatus">
+                <property name="text">
+                 <string>Update Status</string>
+                </property>
+                <property name="variant" stdset="0">
+                 <string>primary</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QPushButton" name="btnKonfirmasiLunas">
+                <property name="text">
+                 <string>Konfirmasi Lunas</string>
+                </property>
+                <property name="variant" stdset="0">
+                 <string>success</string>
+                </property>
+               </widget>
+              </item>
+             </layout>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+         <widget class="QWidget" name="tabStatistik">
+          <attribute name="title">
+           <string>Statistik &amp;&amp; Rekap</string>
+          </attribute>
+          <layout class="QVBoxLayout" name="tabStatistikRootLayout">
+           <property name="spacing">
+            <number>14</number>
+           </property>
+           <property name="leftMargin">
+            <number>0</number>
+           </property>
+           <property name="topMargin">
+            <number>6</number>
+           </property>
+           <property name="rightMargin">
+            <number>0</number>
+           </property>
+           <property name="bottomMargin">
+            <number>0</number>
+           </property>
+           <item>
+            <widget class="QStackedWidget" name="stackStatistik">
+             <property name="currentIndex">
+              <number>0</number>
+             </property>
+             <widget class="QWidget" name="pageStatistikContent">
+              <layout class="QVBoxLayout" name="statistikContentLayout" stretch="0,0,1">
+               <property name="spacing">
+                <number>14</number>
+               </property>
+               <property name="leftMargin">
+                <number>0</number>
+               </property>
+               <property name="topMargin">
+                <number>0</number>
+               </property>
+               <property name="rightMargin">
+                <number>0</number>
+               </property>
+               <property name="bottomMargin">
+                <number>0</number>
+               </property>
+               <item>
+                <layout class="QHBoxLayout" name="rowKpiUtama" stretch="1,1,1">
+                 <property name="spacing">
+                  <number>14</number>
+                 </property>
+                 <item>
+                  <widget class="QGroupBox" name="groupPendapatanLunas">
+                   <property name="title">
+                    <string/>
+                   </property>
+                   <property name="kpiPrimary" stdset="0">
+                    <bool>true</bool>
+                   </property>
+                   <layout class="QVBoxLayout" name="kpiLunasLayout">
+                    <property name="spacing">
+                     <number>4</number>
+                    </property>
+                    <item>
+                     <widget class="QLabel" name="lblTitleLunas">
+                      <property name="text">
+                       <string>Pendapatan Lunas</string>
+                      </property>
+                      <property name="role" stdset="0">
+                       <string>kpiLabel</string>
+                      </property>
+                     </widget>
+                    </item>
+                    <item>
+                     <widget class="QLabel" name="labelPendapatanLunas">
+                      <property name="text">
+                       <string>Rp52.500</string>
+                      </property>
+                      <property name="role" stdset="0">
+                       <string>kpiValueSuccess</string>
+                      </property>
+                     </widget>
+                    </item>
+                    <item>
+                     <widget class="QLabel" name="labelSubLunas">
+                      <property name="text">
+                       <string>2 nota sudah dibayar</string>
+                      </property>
+                      <property name="role" stdset="0">
+                       <string>helperText</string>
+                      </property>
+                     </widget>
+                    </item>
+                   </layout>
+                  </widget>
+                 </item>
+                 <item>
+                  <widget class="QGroupBox" name="groupTotalPiutang">
+                   <property name="title">
+                    <string/>
+                   </property>
+                   <property name="kpiPrimary" stdset="0">
+                    <bool>true</bool>
+                   </property>
+                   <layout class="QVBoxLayout" name="kpiPiutangLayout">
+                    <property name="spacing">
+                     <number>4</number>
+                    </property>
+                    <item>
+                     <widget class="QLabel" name="lblTitlePiutang">
+                      <property name="text">
+                       <string>Total Piutang</string>
+                      </property>
+                      <property name="role" stdset="0">
+                       <string>kpiLabel</string>
+                      </property>
+                     </widget>
+                    </item>
+                    <item>
+                     <widget class="QLabel" name="labelTotalPiutang">
+                      <property name="text">
+                       <string>Rp42.000</string>
+                      </property>
+                      <property name="role" stdset="0">
+                       <string>kpiValueDanger</string>
+                      </property>
+                     </widget>
+                    </item>
+                    <item>
+                     <widget class="QLabel" name="labelSubPiutang">
+                      <property name="text">
+                       <string>1 nota belum lunas</string>
+                      </property>
+                      <property name="role" stdset="0">
+                       <string>helperText</string>
+                      </property>
+                     </widget>
+                    </item>
+                   </layout>
+                  </widget>
+                 </item>
+                 <item>
+                  <widget class="QGroupBox" name="groupAntreanAktif">
+                   <property name="title">
+                    <string/>
+                   </property>
+                   <property name="kpiPrimary" stdset="0">
+                    <bool>true</bool>
+                   </property>
+                   <layout class="QVBoxLayout" name="kpiAktifLayout">
+                    <property name="spacing">
+                     <number>4</number>
+                    </property>
+                    <item>
+                     <widget class="QLabel" name="lblTitleAktif">
+                      <property name="text">
+                       <string>Antrean Aktif</string>
+                      </property>
+                      <property name="role" stdset="0">
+                       <string>kpiLabel</string>
+                      </property>
+                     </widget>
+                    </item>
+                    <item>
+                     <widget class="QLabel" name="labelAntreanAktif">
+                      <property name="text">
+                       <string>3 nota</string>
+                      </property>
+                      <property name="role" stdset="0">
+                       <string>kpiValueAccent</string>
+                      </property>
+                     </widget>
+                    </item>
+                    <item>
+                     <widget class="QLabel" name="labelSubAktif">
+                      <property name="text">
+                       <string>Belum diambil pelanggan</string>
+                      </property>
+                      <property name="role" stdset="0">
+                       <string>helperText</string>
+                      </property>
+                     </widget>
+                    </item>
+                   </layout>
+                  </widget>
+                 </item>
+                </layout>
+               </item>
+               <item>
+                <layout class="QHBoxLayout" name="rowKpiPendukung" stretch="1,1,1">
+                 <property name="spacing">
+                  <number>14</number>
+                 </property>
+                 <item>
+                  <widget class="QGroupBox" name="groupTotalBerat">
+                   <property name="title">
+                    <string/>
+                   </property>
+                   <property name="kpiSecondary" stdset="0">
+                    <bool>true</bool>
+                   </property>
+                   <layout class="QVBoxLayout" name="kpiBeratLayout">
+                    <property name="spacing">
+                     <number>3</number>
+                    </property>
+                    <item>
+                     <widget class="QLabel" name="lblTitleBerat">
+                      <property name="text">
+                       <string>Total Berat Cucian</string>
+                      </property>
+                      <property name="role" stdset="0">
+                       <string>kpiLabel</string>
+                      </property>
+                     </widget>
+                    </item>
+                    <item>
+                     <widget class="QLabel" name="labelTotalBerat">
+                      <property name="text">
+                       <string>11,0 kg</string>
+                      </property>
+                      <property name="role" stdset="0">
+                       <string>kpiValueSecondary</string>
+                      </property>
+                     </widget>
+                    </item>
+                    <item>
+                     <widget class="QLabel" name="labelSubBerat">
+                      <property name="text">
+                       <string>Rata-rata nota: Rp31.500</string>
+                      </property>
+                      <property name="role" stdset="0">
+                       <string>helperText</string>
+                      </property>
+                     </widget>
+                    </item>
+                   </layout>
+                  </widget>
+                 </item>
+                 <item>
+                  <widget class="QGroupBox" name="groupJumlahPelanggan">
+                   <property name="title">
+                    <string/>
+                   </property>
+                   <property name="kpiSecondary" stdset="0">
+                    <bool>true</bool>
+                   </property>
+                   <layout class="QVBoxLayout" name="kpiPelangganLayout">
+                    <property name="spacing">
+                     <number>3</number>
+                    </property>
+                    <item>
+                     <widget class="QLabel" name="lblTitlePelanggan">
+                      <property name="text">
+                       <string>Pelanggan Terdaftar</string>
+                      </property>
+                      <property name="role" stdset="0">
+                       <string>kpiLabel</string>
+                      </property>
+                     </widget>
+                    </item>
+                    <item>
+                     <widget class="QLabel" name="labelJumlahPelanggan">
+                      <property name="text">
+                       <string>3 orang</string>
+                      </property>
+                      <property name="role" stdset="0">
+                       <string>kpiValueSecondary</string>
+                      </property>
+                     </widget>
+                    </item>
+                    <item>
+                     <widget class="QLabel" name="labelPelangganTeraktif">
+                      <property name="text">
+                       <string>Teraktif: Siti Aminah (5x)</string>
+                      </property>
+                      <property name="role" stdset="0">
+                       <string>helperText</string>
+                      </property>
+                     </widget>
+                    </item>
+                   </layout>
+                  </widget>
+                 </item>
+                 <item>
+                  <widget class="QGroupBox" name="groupRasioPelunasan">
+                   <property name="title">
+                    <string/>
+                   </property>
+                   <property name="kpiSecondary" stdset="0">
+                    <bool>true</bool>
+                   </property>
+                   <layout class="QVBoxLayout" name="kpiRasioLayout">
+                    <property name="spacing">
+                     <number>6</number>
+                    </property>
+                    <item>
+                     <widget class="QLabel" name="lblTitleRasio">
+                      <property name="text">
+                       <string>Rasio Pelunasan</string>
+                      </property>
+                      <property name="role" stdset="0">
+                       <string>kpiLabel</string>
+                      </property>
+                     </widget>
+                    </item>
+                    <item>
+                     <widget class="QLabel" name="labelRasioPelunasan">
+                      <property name="text">
+                       <string>66,7%</string>
+                      </property>
+                      <property name="role" stdset="0">
+                       <string>kpiValueSecondary</string>
+                      </property>
+                     </widget>
+                    </item>
+                    <item>
+                     <widget class="QProgressBar" name="progressRasioLunas">
+                      <property name="value">
+                       <number>67</number>
+                      </property>
+                      <property name="textVisible">
+                       <bool>false</bool>
+                      </property>
+                     </widget>
+                    </item>
+                   </layout>
+                  </widget>
+                 </item>
+                </layout>
+               </item>
+               <item>
+                <layout class="QHBoxLayout" name="rowBottomStatistik" stretch="6,4">
+                 <property name="spacing">
+                  <number>16</number>
+                 </property>
+                 <item>
+                  <widget class="QFrame" name="cardRekapLayanan">
+                   <property name="card" stdset="0">
+                    <bool>true</bool>
+                   </property>
+                   <layout class="QVBoxLayout" name="rekapLayananLayout">
+                    <property name="spacing">
+                     <number>12</number>
+                    </property>
+                    <property name="leftMargin">
+                     <number>20</number>
+                    </property>
+                    <property name="topMargin">
+                     <number>18</number>
+                    </property>
+                    <property name="rightMargin">
+                     <number>20</number>
+                    </property>
+                    <property name="bottomMargin">
+                     <number>18</number>
+                    </property>
+                    <item>
+                     <layout class="QHBoxLayout" name="headerRekapLayanan">
+                      <item>
+                       <widget class="QLabel" name="titleRekapLayanan">
+                        <property name="text">
+                         <string>Rekap per Jenis Layanan</string>
+                        </property>
+                        <property name="role" stdset="0">
+                         <string>cardTitle</string>
+                        </property>
+                       </widget>
+                      </item>
+                      <item>
+                       <spacer name="spacerRekapLayanan">
+                        <property name="orientation">
+                         <enum>Qt::Horizontal</enum>
+                        </property>
+                        <property name="sizeHint" stdset="0">
+                         <size>
+                          <width>40</width>
+                          <height>20</height>
+                         </size>
+                        </property>
+                       </spacer>
+                      </item>
+                      <item>
+                       <widget class="QLabel" name="badgeRekapStruct">
+                        <property name="text">
+                         <string>struct RekapLayanan</string>
+                        </property>
+                        <property name="role" stdset="0">
+                         <string>badgeOcean</string>
+                        </property>
+                       </widget>
+                      </item>
+                     </layout>
+                    </item>
+                    <item>
+                     <widget class="QTableWidget" name="tableRekapLayanan">
+                      <property name="selectionMode">
+                       <enum>QAbstractItemView::NoSelection</enum>
+                      </property>
+                      <property name="editTriggers">
+                       <set>QAbstractItemView::NoEditTriggers</set>
+                      </property>
+                      <property name="columnCount">
+                       <number>5</number>
+                      </property>
+                      <column>
+                       <property name="text">
+                        <string>LAYANAN</string>
+                       </property>
+                      </column>
+                      <column>
+                       <property name="text">
+                        <string>NOTA</string>
+                       </property>
+                      </column>
+                      <column>
+                       <property name="text">
+                        <string>BERAT</string>
+                       </property>
+                      </column>
+                      <column>
+                       <property name="text">
+                        <string>PENDAPATAN</string>
+                       </property>
+                      </column>
+                      <column>
+                       <property name="text">
+                        <string>KONTRIBUSI OMZET</string>
+                       </property>
+                      </column>
+                     </widget>
+                    </item>
+                   </layout>
+                  </widget>
+                 </item>
+                 <item>
+                  <widget class="QFrame" name="cardProporsiOmzet">
+                   <property name="card" stdset="0">
+                    <bool>true</bool>
+                   </property>
+                   <layout class="QVBoxLayout" name="proporsiOmzetLayout" stretch="0,1,0">
+                    <property name="spacing">
+                     <number>12</number>
+                    </property>
+                    <property name="leftMargin">
+                     <number>20</number>
+                    </property>
+                    <property name="topMargin">
+                     <number>18</number>
+                    </property>
+                    <property name="rightMargin">
+                     <number>20</number>
+                    </property>
+                    <property name="bottomMargin">
+                     <number>18</number>
+                    </property>
+                    <item>
+                     <widget class="QLabel" name="titleProporsiOmzet">
+                      <property name="text">
+                       <string>Kontribusi Omzet per Paket Layanan</string>
+                      </property>
+                      <property name="role" stdset="0">
+                       <string>cardTitle</string>
+                      </property>
+                     </widget>
+                    </item>
+                    <item>
+                     <widget class="QWidget" name="donutChartHost" native="true">
+                      <property name="minimumSize">
+                       <size>
+                        <width>280</width>
+                        <height>190</height>
+                       </size>
+                      </property>
+                     </widget>
+                    </item>
+                    <item>
+                     <widget class="QPushButton" name="btnRefreshRekap">
+                      <property name="text">
+                       <string>Refresh Rekap</string>
+                      </property>
+                      <property name="variant" stdset="0">
+                       <string>primary</string>
+                      </property>
+                     </widget>
+                    </item>
+                   </layout>
+                  </widget>
+                 </item>
+                </layout>
+               </item>
+              </layout>
+             </widget>
+             <widget class="QWidget" name="pageStatistikEmpty">
+              <layout class="QVBoxLayout" name="pageStatistikEmptyLayout">
+               <item>
+                <widget class="QFrame" name="boxStatistikEmpty">
+                 <property name="stateBox" stdset="0">
+                  <bool>true</bool>
+                 </property>
+                 <layout class="QVBoxLayout" name="boxStatistikEmptyLayout">
+                  <property name="spacing">
+                   <number>12</number>
+                  </property>
+                  <item>
+                   <spacer name="statEmptyTopSpacer">
+                    <property name="orientation">
+                     <enum>Qt::Vertical</enum>
+                    </property>
+                    <property name="sizeHint" stdset="0">
+                     <size><width>20</width><height>40</height></size>
+                    </property>
+                   </spacer>
+                  </item>
+                  <item>
+                   <widget class="QLabel" name="labelStatistikEmptyTitle">
+                    <property name="text">
+                     <string>Belum ada transaksi untuk direkap</string>
+                    </property>
+                    <property name="alignment">
+                     <set>Qt::AlignCenter</set>
+                    </property>
+                    <property name="role" stdset="0">
+                     <string>cardTitle</string>
+                    </property>
+                   </widget>
+                  </item>
+                  <item>
+                   <widget class="QLabel" name="labelStatistikEmptyDesc">
+                    <property name="text">
+                     <string>Catat pesanan pertama pada Tab Pesanan Baru agar statistik pendapatan, piutang, dan proporsi omzet terhitung otomatis.</string>
+                    </property>
+                    <property name="alignment">
+                     <set>Qt::AlignCenter</set>
+                    </property>
+                    <property name="wordWrap">
+                     <bool>true</bool>
+                    </property>
+                    <property name="role" stdset="0">
+                     <string>helperText</string>
+                    </property>
+                   </widget>
+                  </item>
+                  <item alignment="Qt::AlignHCenter">
+                   <widget class="QPushButton" name="btnBukaTabPesananDariStat">
+                    <property name="text">
+                     <string>Input Pesanan Pertama</string>
+                    </property>
+                    <property name="variant" stdset="0">
+                     <string>primary</string>
+                    </property>
+                   </widget>
+                  </item>
+                  <item>
+                   <spacer name="statEmptyBottomSpacer">
+                    <property name="orientation">
+                     <enum>Qt::Vertical</enum>
+                    </property>
+                    <property name="sizeHint" stdset="0">
+                     <size><width>20</width><height>40</height></size>
+                    </property>
+                   </spacer>
+                  </item>
+                 </layout>
+                </widget>
+               </item>
+              </layout>
+             </widget>
+             <widget class="QWidget" name="pageStatistikLoading">
+              <layout class="QVBoxLayout" name="pageStatistikLoadingLayout">
+               <item>
+                <widget class="QFrame" name="boxStatistikLoading">
+                 <property name="stateBox" stdset="0">
+                  <bool>true</bool>
+                 </property>
+                 <layout class="QVBoxLayout" name="boxStatistikLoadingLayout">
+                  <item>
+                   <widget class="QLabel" name="labelStatistikLoading">
+                    <property name="text">
+                     <string>Menghitung ulang statistik kas dan rekap layanan...</string>
+                    </property>
+                    <property name="alignment">
+                     <set>Qt::AlignCenter</set>
+                    </property>
+                    <property name="role" stdset="0">
+                     <string>fieldLabel</string>
+                    </property>
+                   </widget>
+                  </item>
+                 </layout>
+                </widget>
+               </item>
+              </layout>
+             </widget>
+             <widget class="QWidget" name="pageStatistikError">
+              <layout class="QVBoxLayout" name="pageStatistikErrorLayout">
+               <item>
+                <widget class="QFrame" name="boxStatistikError">
+                 <property name="stateBox" stdset="0">
+                  <bool>true</bool>
+                 </property>
+                 <layout class="QVBoxLayout" name="boxStatistikErrorLayout">
+                  <property name="spacing">
+                   <number>12</number>
+                  </property>
+                  <item>
+                   <spacer name="statErrTopSpacer">
+                    <property name="orientation">
+                     <enum>Qt::Vertical</enum>
+                    </property>
+                    <property name="sizeHint" stdset="0">
+                     <size><width>20</width><height>40</height></size>
+                    </property>
+                   </spacer>
+                  </item>
+                  <item>
+                   <widget class="QLabel" name="labelStatistikErrorTitle">
+                    <property name="text">
+                     <string>Gagal memuat data rekap statistik</string>
+                    </property>
+                    <property name="alignment">
+                     <set>Qt::AlignCenter</set>
+                    </property>
+                    <property name="role" stdset="0">
+                     <string>cardTitle</string>
+                    </property>
+                   </widget>
+                  </item>
+                  <item>
+                   <widget class="QLabel" name="labelStatistikErrorDesc">
+                    <property name="text">
+                     <string>Berkas data tidak dapat dibaca saat ini. Coba muat ulang data untuk memulihkan ringkasan kas.</string>
+                    </property>
+                    <property name="alignment">
+                     <set>Qt::AlignCenter</set>
+                    </property>
+                    <property name="wordWrap">
+                     <bool>true</bool>
+                    </property>
+                    <property name="role" stdset="0">
+                     <string>helperText</string>
+                    </property>
+                   </widget>
+                  </item>
+                  <item alignment="Qt::AlignHCenter">
+                   <widget class="QPushButton" name="btnCobaUlangStatistik">
+                    <property name="text">
+                     <string>Coba Muat Ulang</string>
+                    </property>
+                    <property name="variant" stdset="0">
+                     <string>primary</string>
+                    </property>
+                   </widget>
+                  </item>
+                  <item>
+                   <spacer name="statErrBottomSpacer">
+                    <property name="orientation">
+                     <enum>Qt::Vertical</enum>
+                    </property>
+                    <property name="sizeHint" stdset="0">
+                     <size><width>20</width><height>40</height></size>
+                    </property>
+                   </spacer>
+                  </item>
+                 </layout>
+                </widget>
+               </item>
+              </layout>
+             </widget>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
